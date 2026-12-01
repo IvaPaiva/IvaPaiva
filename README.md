@@ -1,39 +1,18 @@
 # Olá, eu sou Iva Paiva 👋
 
-## Sobre mim
+**Análise de Sistemas | Implantação de ERP | Gestão de Equipes**
 
-Com cerca de 20 anos de experiência em TI e consultoria de negócios, atuo na implementação e consultoria de ERP, no desenvolvimento em PL/SQL (rotinas customizadas, regras de negócio, integrações), além da utilização de APIs para integração entre sistemas e coordenação de TI. Minha expertise inclui a construção de BI (relatórios e dashboards), tanto em ferramentas embargadas no ERP quanto em plataformas como Bimachine.
+Tenho cerca de 20 anos de experiência em análise de sistemas e consultoria de negócios. Atuo no levantamento de requisitos, na análise de processos e na implantação de ERP, traduzindo as necessidades das áreas em regras de negócio, rotinas de sistema e controles gerenciais.
 
-Ao longo da minha carreira, implementei e gerenciei projetos de sistemas de e-commerce (B2B, B2C), ferramentas de gestão de logística e relatórios gerenciais com IReport. Atualmente, sou coordenador de TI, com foco no gerenciamento de projetos, integração de sistemas e otimização de processos internos. Também atuo como generalista na implantação, implementação, análise e suporte de sistemas ERP, abrangendo áreas como comercial, financeiro e administrativo, com maior ênfase na customização de rotinas.
+Ao longo da minha carreira, participei de projetos de implantação e evolução de sistemas nas áreas comercial, financeira, administrativa e logística. Tenho experiência com ERP Sankhya, customização de rotinas, integração entre sistemas e desenvolvimento de relatórios e dashboards. Também atuei na coordenação de TI, gerenciando projetos e apoiando as áreas usuárias na melhoria de processos.
 
-Além disso, estou iniciando projetos em JavaScript e API REST, utilizando plataformas como Git, GitHub e Figma para desenvolvimento e colaboração, objetivando uma curva de aprendizado full stack.
+Atualmente, sou encarregado do Escritório Agrícola da COMVAP, onde lidero uma equipe administrativa e acompanho orçamento, custos, produtividade e controles operacionais. Minha trajetória no setor sucroenergético inclui quase dez anos de experiência em supervisão de escritório agrícola, além de consultoria na implantação de sistemas gerenciais para empresas do setor.
 
-Possuo também experiência em sistemas agroindustriais, com ênfase na administração de setor agrícola, orçamento e análise de custos agrícolas, atuando em áreas como controles, análises gerenciais, produtividade e tecnologia. Tendo experiência de quase 10 anos como supervisor de escritório agrícola e também como consultor de implementação de sistemas gerenciais em empresas do setor sucroalcooleiro.
+## Principais áreas de atuação
 
-Ao longo dos anos, desenvolvi uma maturidade profissional que me permite construir bons relacionamentos interpessoais, essenciais para boa comunicação e fluidez de processos, com ganhos em produtividade e com foco em simplicidade.
+- **Análise de sistemas e processos** — levantamento de requisitos, regras de negócio e melhoria de rotinas.
+- **Implantação e evolução de ERP** — parametrização, customização, integrações e suporte às áreas usuárias.
+- **Gestão de equipes e projetos** — organização de rotinas, definição de prioridades e acompanhamento de entregas.
+- **Dados e indicadores gerenciais** — orçamento, custos, produtividade, relatórios e dashboards.
 
-<div align="center">
-  <h3>🚀 Tecnologias que utilizo</h3>
-  <p>
-    🐙 GitHub &nbsp; | &nbsp;  &nbsp; 🛢️ PL/SQL &nbsp; | &nbsp; 🎨 Figma &nbsp; | &nbsp; 🔌 API &nbsp; | &nbsp; 🏷️ ERP </p>
-  </p>
-</div>
-<div align="center">
-  <h3>🚀 Tecnologias em trilha de aprendizagem</h3>
-  <p>
-    💻 JavaScript &nbsp; | &nbsp; ⚛️ React &nbsp; | &nbsp; 🅰️ Angular &nbsp;
-    &nbsp; 🎨 Figma &nbsp; | &nbsp; ☕ Java &nbsp; | 🐙 GitHub &nbsp;
-  </p>
-</div>
-
-
-## Contato
-
-<div>
-    <a href="https://www.linkedin.com/in/seu-perfil" target="_blank">
-        <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-    </a>
-    <a href="https://github.com/IvaPaiva" target="_blank">
-        <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-    </a>
-</div>
+**Ferramentas e tecnologias:** ERP Sankhya, SQL, PL/SQL, APIs REST, Excel, Power Query e BI.
